@@ -115,6 +115,8 @@ img { display: block; max-width: 100%; }
 .news-item + .news-item { border-top: 1px solid var(--line); }
 .news-item time { width: fit-content; padding: 3px 8px; border-radius: 7px; background: var(--wash); color: var(--accent); font-size: 12px; font-weight: 850; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .news-item p { font-size: 14px; line-height: 1.8; overflow-wrap: anywhere; }
+.news-item-highlight p { color: var(--accent); }
+.news-item-highlight time { background: var(--accent); color: var(--button-ink); }
 .section-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; }
 .section-heading h2 { font-size: 27px; line-height: 1.35; letter-spacing: -.035em; font-weight: 900; }
 .heading-dot { color: var(--accent); }
